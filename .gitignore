@@ -1,0 +1,5 @@
+node_modules/
+.qodo
+dist/
+.env
+.DS_Store
